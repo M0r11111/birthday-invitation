@@ -42,7 +42,7 @@ HTML, CSS, JavaScript без библиотек и сборки. Шрифты Pa
 ```
 index.html      разметка и стили
 script.js       обратный отсчёт
-preview.png     картинка для превью ссылки
+preview-v2.jpg  картинка для превью ссылки
 screenshots/    скриншоты для README
 ```
 
